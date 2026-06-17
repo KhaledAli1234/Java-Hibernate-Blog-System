@@ -1,17 +1,54 @@
-# CS308 Spring 2022
+# Java Hibernate Blog System
 
-***[Hibernate Tutorial](https://www.tutorialspoint.com/hibernate/index.htm)***
+A Java-based Blog System developed using Hibernate ORM and JPA annotations. The project demonstrates database operations using the DAO pattern, entity relationships, Criteria API filtering, and Hibernate caching mechanisms.
 
-***[Hibernate Tutorial](https://www.javatpoint.com/hibernate-tutorial)***
+## Features
 
-***[Hibernate example](https://www.codejava.net/frameworks/hibernate/how-to-make-hibernate-work-with-oracle-database)***
+### Entity Relationships
 
-***[Criteria Query example](https://www.baeldung.com/hibernate-criteria-queries)***
+* One-to-Many Relationship
+* Many-to-One Relationship
+* Many-to-Many Relationship
 
-***[Oracle Maven Dependency](https://mvnrepository.com/artifact/com.oracle.database.jdbc/ojdbc8/21.5.0.0)***
+### Database Operations
 
-***[Hibernate Maven Dependency](https://mvnrepository.com/artifact/org.hibernate/hibernate-core/5.6.7.Final)***
+* Insert Data
+* Retrieve Data
+* Dynamic Filtering using Criteria API
+* DAO Pattern Implementation
 
-***[Ehcache Maven Dependency](https://mvnrepository.com/artifact/net.sf.ehcache/ehcache)***
+### Hibernate Features
 
-***[Hibernate Ehcache Relocation Maven Dependency](https://mvnrepository.com/artifact/org.hibernate/hibernate-ehcache)***
+* Hibernate ORM
+* JPA Annotations
+* Lazy Loading
+* Second Level Cache
+* Cacheable Entities
+
+## Entities
+
+### Blogs
+
+* Blog ID
+* Title
+* Date
+* Associated Comments
+
+### Comments
+
+* Comment ID
+* Content
+* Approval Status
+* Related Blog
+
+## Technologies
+
+* Java
+* Hibernate ORM
+* JPA
+* Criteria API
+* Lombok
+* DAO Pattern
+* Object-Oriented Programming (OOP)
+
+This project was developed as part of a Database course to demonstrate Hibernate ORM concepts, entity mappings, caching, and dynamic query construction.
